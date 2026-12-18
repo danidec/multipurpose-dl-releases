@@ -15,10 +15,11 @@ pause and resume, batches, and a browser extension that sends downloads to the a
 **MDL for Mac** downloads YouTube, Instagram and TikTok videos, with batches, progress windows and pause and resume.
 It's released separately from the Windows app, with tags that start with `mac-v`.
 
-1. Install [Homebrew](https://brew.sh).
-2. Open the [newest Mac release](https://github.com/danidec/multipurpose-dl-releases/releases?q=mac-v&expanded=true). Under *Assets*, download `MDL-Mac-<version>.zip`, then unzip it into a folder it can stay in (e.g. `~/MDL`).
-3. In Terminal, in that folder, run `bash setup.sh`.
-4. Open **MDL** from Applications. The first time, right-click it and choose **Open**.
+It needs an Apple Silicon Mac (M1 or newer) with macOS 12 or newer.
+
+1. Open the [newest Mac release](https://github.com/danidec/multipurpose-dl-releases/releases?q=mac-v&expanded=true). Under *Assets*, download `MDL-Mac-<version>.dmg`, open it, and drag MDL onto Applications.
+2. Open MDL. macOS says it could not verify MDL, because the app isn't signed with an Apple developer account. Click **Done** (not *Move to Trash*, which deletes the app).
+3. Open **System Settings > Privacy & Security**, scroll down to Security, and click **Open Anyway** next to the message about MDL. After that it opens normally.
 
 MDL for Mac updates itself in the same way (**Options > Application > Updates**).
 
